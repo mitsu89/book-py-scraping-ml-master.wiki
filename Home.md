@@ -4,7 +4,7 @@ Welcome to the book-py-scraping-ml-master wiki!
 1. bs-kawase.py
 - url変更　"https://api.aoikujira.com/index.php?fx"
 - 次の部分は抽出できない
-    ### code
+     code
         任意のデータを抽出 --- (※1)
         jpy = soup.select_one("jpy").string
         print("usd/jpy=", jpy.string)
