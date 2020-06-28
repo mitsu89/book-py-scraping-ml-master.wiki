@@ -19,7 +19,9 @@ Welcome to the book-py-scraping-ml-master wiki!
 ### 1. sel-avocado.py
 - code変更   cssセレクタ soup.select("li:nth-of-type(8)")は記述通りのふるまいはしない。
     
-      nth-of-type(8)はnoneとなる。　id="fr-list"で4要素、id="ve-list"で５要素の合計を順番にカウントしない。 要素数は５までしか存在しない。
+      nth-of-type(8)はnoneとなる。　id="fr-list"で4要素、id="ve-list"で５要素の合計を順番にカウントしない。 
+
+      要素数は５までしか存在しない。
        
       nth-of-type(1)は["リンゴ", "ダイコン"]       
 
