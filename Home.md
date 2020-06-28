@@ -21,7 +21,7 @@ Welcome to the book-py-scraping-ml-master wiki!
     
       nth-of-type(8)はnoneとなる。　id="fr-list"で4要素、id="ve-list"で５要素の合計を順番にカウントしない。 要素数は５までしか存在しない。
        
-      nth-of-type(1)は["りんご", "ダイコン"]       
+      nth-of-type(1)は["リンゴ", "ダイコン"]       
 
       nth-of-type(2)は["ブドウ", "パプリカ"] 
 
