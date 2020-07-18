@@ -7,4 +7,5 @@
 
 ## Chapter2-5
 1. everday-kawase.py
--  
+-  Chapter1 bs-kawase.py で求めたデータをjson.dumps
+-  上記をjson.loadsしてからは、本書のプラグラムの通り。
