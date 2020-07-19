@@ -14,3 +14,5 @@
 
 ## Keras について
 1. TensorFlow version2.1.0 で　古いversionのプログラムを実行方法
+- 下記コードを参照
+##### code 
