@@ -32,7 +32,7 @@
 - (* 6)で引数　epochs=10がぬけているので、追加
 
 ##### code
-        # データで訓練 --- (※5)	
-	hist = model.fit(
-	    X_train, y_train,
-	    epochs=10)
+          # データで訓練 --- (※5)	
+          hist = model.fit(
+              X_train, y_train,
+              epochs=10)
