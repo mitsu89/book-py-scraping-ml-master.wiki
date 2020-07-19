@@ -1,3 +1,4 @@
+**Pythonによるスクレイピング＆機械学習[開発テクニック] サンプルコードの修正点**
 ## TensorFlow について
 1. TensorFlow version2.1.0 で　古いversionのプログラムを実行方法
 - tensorflowの代わりにtensorflow.compat.v1 を importし　tf.disable_v2_behavior()
