@@ -1,3 +1,4 @@
+**Pythonによるスクレイピング＆機械学習[開発テクニック] サンプルコードの修正点**
 ## Chapter2-2
 1.selenium chromedriverの導入と注意点
 -  conda　conda-forgeでinstall　chromedriverのversionはchromeのversionと合わせる。
