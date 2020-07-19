@@ -1,4 +1,4 @@
-**Pythonによるスクレイピング＆機械学習[開発テクニック] サンプルコードの修正点** Chapter1
+**Pythonによるスクレイピング＆機械学習[開発テクニック] サンプルコードの修正点**
 ## Chapter 1-2
 ### 1. bs-kawase.py
 - url変更　"https://api.aoikujira.com/index.php?fx"
