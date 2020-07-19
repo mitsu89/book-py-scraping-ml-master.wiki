@@ -15,4 +15,24 @@
 ## Keras について
 1. TensorFlow version2.1.0 で　古いversionのプログラムを実行方法
 - 下記コードを参照
-##### code 
+
+##### code
+    import tensorflow as tf
+    # from keras.datasets import mnist     ---> tf.keras.datasets.mnist
+    # from keras.models import Sequential  ---> ff.keras.models.Sequential()
+    # from keras.layers.core import Dense, Dropout, Activation
+    #                                      ---> tf.keras.layers.Dense()
+    #                                      ---> tf.keras.layers.Activation()
+    #                                      ---> tf.keras.layers.Dropout()
+    # from keras.optimizers import Adam    ---> tf.keras.optimizers.Adam()
+    # from keras.utils import np_utils     ---> tf.keras.utils
+
+2. keras-mnist.py
+- Epoch 10回実行されない。
+- (* 6)で引数　epochs=10がぬけているので、追加
+
+##### code
+        # データで訓練 --- (※5)	
+	hist = model.fit(
+	    X_train, y_train,
+	    epochs=10)
