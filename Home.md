@@ -1,10 +1,11 @@
 Welcome to the book-py-scraping-ml-master wiki!
 # **Pythonによるスクレイピング＆機械学習[開発テクニック] サンプルコードの修正点**
+# Chapter1
 ## Chapter 1-2
 ### 1. bs-kawase.py
 - url変更　"https://api.aoikujira.com/index.php?fx"
 - code変更　cssセレクタ　"input#f_rate > value" は作動しない。
-     ##### 変更前code
+    ##### 変更前code
          任意のデータを抽出 --- (※1)
          jpy = soup.select_one("jpy").string
          print("usd/jpy=", jpy.string)
